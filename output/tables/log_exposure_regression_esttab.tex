@@ -1,0 +1,73 @@
+\begingroup
+\scriptsize
+\setstretch{1}
+\renewcommand{\arraystretch}{0.9}
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}lrrrr@{}}
+\caption{Regression results using log PFAS exposure}
+\label{tab:reg_log_exposure}\\
+\toprule
+& \multicolumn{2}{c}{(1) Without spending} & \multicolumn{2}{c}{(2) With spending} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Variable & Estimate & SE & Estimate & SE \\
+\midrule
+\endfirsthead
+\multicolumn{5}{l}{\textit{Table \thetable\ continued}}\\
+\toprule
+& \multicolumn{2}{c}{(1) Without spending} & \multicolumn{2}{c}{(2) With spending} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Variable & Estimate & SE & Estimate & SE \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{\textit{Continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{Region} (reference: Mid Atlantic)    &                     &            &                     &            \\
+North Central                                &       0.015         &     (0.020)&       0.037\sym{**} &     (0.018)\\
+Northeast                                    &      -0.020         &     (0.021)&      -0.010         &     (0.019)\\
+Southeast                                    &      -0.018         &     (0.020)&      -0.019         &     (0.019)\\
+Southwest                                    &      -0.072\sym{***}&     (0.022)&      -0.062\sym{***}&     (0.020)\\
+West                                         &      -0.208\sym{***}&     (0.025)&      -0.198\sym{***}&     (0.022)\\
+\addlinespace \textbf{Age} (reference: $<30$)&                     &            &                     &            \\
+30--34                                       &       0.253\sym{***}&     (0.064)&       0.208\sym{***}&     (0.059)\\
+35--39                                       &       0.263\sym{***}&     (0.062)&       0.192\sym{***}&     (0.057)\\
+40--44                                       &       0.267\sym{***}&     (0.061)&       0.207\sym{***}&     (0.056)\\
+45--49                                       &       0.183\sym{***}&     (0.061)&       0.164\sym{***}&     (0.056)\\
+50--54                                       &       0.204\sym{***}&     (0.060)&       0.188\sym{***}&     (0.055)\\
+55--64                                       &       0.428\sym{***}&     (0.058)&       0.373\sym{***}&     (0.054)\\
+$65+$                                        &       0.587\sym{***}&     (0.059)&       0.516\sym{***}&     (0.054)\\
+\addlinespace \textbf{Household income} (reference: $<\char36 30{,}000$)&                     &            &                     &            \\
+\char36 30,000--49,999                       &       0.021         &     (0.020)&       0.031\sym{*}  &     (0.019)\\
+\char36 50,000--69,999                       &       0.053\sym{**} &     (0.022)&       0.052\sym{***}&     (0.020)\\
+\char36 70,000--99,999                       &       0.049\sym{**} &     (0.022)&       0.058\sym{***}&     (0.020)\\
+$\char36 100,000+$                           &       0.033         &     (0.023)&       0.030         &     (0.021)\\
+\addlinespace \textbf{Race and ethnicity} (reference: Asian)&                     &            &                     &            \\
+Black/African American                       &       0.251\sym{***}&     (0.037)&       0.224\sym{***}&     (0.034)\\
+Hispanic White                               &      -0.016         &     (0.043)&      -0.038         &     (0.040)\\
+Non-Hispanic White                           &       0.180\sym{***}&     (0.034)&       0.100\sym{***}&     (0.031)\\
+Other                                        &       0.066         &     (0.042)&       0.031         &     (0.038)\\
+\addlinespace \textbf{Married} (reference: No)&                     &            &                     &            \\
+Yes                                          &       0.098\sym{***}&     (0.016)&       0.271\sym{***}&     (0.014)\\
+\addlinespace \textbf{Employment} (reference: Full-time)&                     &            &                     &            \\
+Part-time                                    &       0.015         &     (0.020)&      -0.030\sym{*}  &     (0.018)\\
+Unemployment                                 &       0.106\sym{***}&     (0.020)&       0.037\sym{**} &     (0.018)\\
+\addlinespace \textbf{Education} (reference: high school or less)&                     &            &                     &            \\
+Some college / college graduate              &       0.015         &     (0.016)&       0.006         &     (0.015)\\
+Postgraduate                                 &      -0.056\sym{**} &     (0.023)&      -0.075\sym{***}&     (0.021)\\
+\addlinespace \textbf{Children under 18} (reference: No)&                     &            &                     &            \\
+Yes                                          &      -0.140\sym{***}&     (0.018)&      -0.005         &     (0.016)\\
+\addlinespace \textbf{WIC} (reference: No)   &                     &            &                     &            \\
+Yes                                          &      -0.027         &     (0.020)&      -0.052\sym{***}&     (0.018)\\
+Annual per-capita grocery spending (\char36 1,000s)&                     &            &       0.303\sym{***}&     (0.004)\\
+\addlinespace
+Observations                                 &     137,723         &            &     137,723         &            \\
+$R^2$                                        &        0.05         &            &        0.20         &            \\
+\end{longtable}
+
+\begin{minipage}{0.95\linewidth}
+\scriptsize
+\textit{Notes:} The outcome is log annual per-capita PFOA+PFOS exposure. Both models include year fixed effects and the covariates in main-text Table~3; Model~2 adds annual per-capita grocery spending (household spending divided by household size excluding children aged 12 or younger), in \char36 1,000s. The 352 zero-exposure observations (0.255\%) are excluded. Standard errors are clustered by household. For indicators, percentage differences are \(100[\exp(\hat\beta)-1]\). *, **, and *** indicate significance at the 10\%, 5\%, and 1\% levels.
+\end{minipage}
+\endgroup

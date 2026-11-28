@@ -1,0 +1,6 @@
+analysis,outcome,denominator,n_household_years,unweighted_mean,projection_weighted_mean,zero_exposure_household_years
+baseline,pfas_ind_baseline,household_size_dechild,138075,3419.2951748282117,3167.360143587445,352
+national_only,pfas_ind_national_only,household_size_dechild,138075,3376.890164590142,3130.421770448656,361
+exclude_butter_potatoes_olive_oil,pfas_ind_exclude_bpo,household_size_dechild,138075,1677.423933830469,1589.180975848656,488
+total_household_size,pfas_ind_total_household,household_size,138075,3286.372135086332,2940.0894010357497,352
+adult_equivalence,pfas_ind_adult_equiv,adult_equiv_scale,138075,4184.957135697664,3800.9266602909047,352

@@ -1,0 +1,75 @@
+\begingroup
+\scriptsize
+\setstretch{1}
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}lrrrr@{}}
+\caption{Regression results}
+\label{tab:reg}\\
+\toprule
+& \multicolumn{2}{c}{(1) Without spending} & \multicolumn{2}{c}{(2) With spending} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Variable & Estimate & SE & Estimate & SE \\
+\midrule
+\endfirsthead
+\multicolumn{5}{l}{\textit{Table \thetable\ continued}}\\
+\toprule
+& \multicolumn{2}{c}{(1) Without spending} & \multicolumn{2}{c}{(2) With spending} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Variable & Estimate & SE & Estimate & SE \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{\textit{Continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{Region} (reference: Mid Atlantic)&                     &            &                     &            \\
+North Central                      &      -62.54         &     (56.90)&        2.21         &     (50.80)\\
+Northeast                          &      135.18\sym{**} &     (61.72)&      168.99\sym{***}&     (56.22)\\
+Southeast                          &     -144.60\sym{**} &     (57.84)&     -147.77\sym{***}&     (52.08)\\
+Southwest                          &     -270.96\sym{***}&     (60.83)&     -240.03\sym{***}&     (54.65)\\
+West                               &     -478.37\sym{***}&     (61.55)&     -446.95\sym{***}&     (54.53)\\
+\addlinespace \textbf{Age} (reference: $<30$)&                     &            &                     &            \\
+30--34                             &      377.21\sym{***}&    (138.51)&      248.36\sym{**} &    (125.82)\\
+35--39                             &      389.03\sym{***}&    (130.63)&      179.51         &    (118.85)\\
+40--44                             &      389.23\sym{***}&    (130.71)&      214.99\sym{*}  &    (119.39)\\
+45--49                             &      181.86         &    (129.22)&      125.83         &    (117.97)\\
+50--54                             &      148.38         &    (127.48)&      102.16         &    (116.73)\\
+55--64                             &      754.12\sym{***}&    (126.96)&      587.29\sym{***}&    (116.46)\\
+$65+$                              &    1,165.53\sym{***}&    (129.20)&      952.55\sym{***}&    (118.95)\\
+\addlinespace \textbf{Household income} (reference: $<\char36 30{,}000$)&                     &            &                     &            \\
+\char36 30,000--49,999             &      -97.05\sym{*}  &     (56.34)&      -69.69         &     (50.99)\\
+\char36 50,000--69,999             &       24.26         &     (63.22)&       17.66         &     (57.35)\\
+\char36 70,000--99,999             &      -19.84         &     (60.56)&        2.07         &     (54.53)\\
+$\char36 100,000+$                 &      -76.43         &     (61.65)&      -86.77         &     (55.37)\\
+\addlinespace \textbf{Race and ethnicity} (reference: Asian)&                     &            &                     &            \\
+Black/African American             &      546.34\sym{***}&     (87.26)&      465.70\sym{***}&     (77.82)\\
+Hispanic White                     &      -58.72         &     (87.10)&     -124.35         &     (77.39)\\
+Non-Hispanic White                 &      316.41\sym{***}&     (71.31)&       78.52         &     (63.67)\\
+Other                              &      131.65         &     (92.52)&       27.75         &     (82.38)\\
+\addlinespace \textbf{Marital status} (reference: No)&                     &            &                     &            \\
+Yes                                &      -82.58\sym{**} &     (40.82)&      427.58\sym{***}&     (36.14)\\
+\addlinespace \textbf{Employment} (reference: Full-time)&                     &            &                     &            \\
+Part-time                          &      117.71\sym{**} &     (46.25)&      -16.19         &     (39.95)\\
+Unemployment                       &      329.99\sym{***}&     (45.65)&      122.97\sym{***}&     (39.88)\\
+\addlinespace \textbf{Education} (reference: high school or less)&                     &            &                     &            \\
+Some college / college graduate    &       49.71         &     (42.35)&       22.13         &     (38.23)\\
+Postgraduate                       &      -77.50         &     (56.27)&     -134.57\sym{***}&     (50.54)\\
+\addlinespace \textbf{Children under 18} (reference: No)&                     &            &                     &            \\
+Yes                                &     -476.61\sym{***}&     (37.81)&      -79.62\sym{**} &     (32.45)\\
+\addlinespace \textbf{WIC} (reference: No)&                     &            &                     &            \\
+Yes                                &      -41.10         &     (49.53)&     -113.51\sym{***}&     (43.41)\\
+Annual per-capita grocery spending (USD)&                     &            &        0.89\sym{***}&      (0.02)\\
+\addlinespace
+Observations                       &     138,075         &            &     138,075         &            \\
+$R^2$                              &        0.04         &            &        0.22         &            \\
+\end{longtable}
+
+\begin{minipage}{0.95\linewidth}
+\scriptsize
+\textit{Notes:} The outcome is annual household per-capita PFOA+PFOS exposure (ng). Both models include the listed covariates and year fixed effects; Model~2 adds annual per-capita grocery spending (annual household spending divided by household size excluding children aged 12 or younger), in U.S. dollars. Standard errors are clustered by household (61,532 clusters). State-level wild-cluster-bootstrap inference using 49 clusters is reported in Supplementary Table 7. *, **, and *** indicate significance at the 10\%, 5\%, and 1\% levels.
+\end{minipage}
+\\
+\\
+\endgroup

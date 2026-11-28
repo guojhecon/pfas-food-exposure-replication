@@ -1,0 +1,106 @@
+analysis,outcome,denominator,feature,group_code,group,n_household_years,weighted_arithmetic_mean,weighted_geometric_mean
+baseline,pfas_ind_baseline,household_size_dechild,Region,0.0,Mid Atlantic,24613,3529.9006170623943,2214.536833368182
+baseline,pfas_ind_baseline,household_size_dechild,Region,1.0,North Central,28587,3371.525704252328,2200.722098685588
+baseline,pfas_ind_baseline,household_size_dechild,Region,2.0,Northeast,24194,3618.423857370947,2152.693181323094
+baseline,pfas_ind_baseline,household_size_dechild,Region,3.0,Southeast,23283,3420.8579884875685,2202.293087105765
+baseline,pfas_ind_baseline,household_size_dechild,Region,4.0,Southwest,20560,3078.034470003884,1952.837916879884
+baseline,pfas_ind_baseline,household_size_dechild,Region,5.0,West,16838,2849.699051508632,1700.4435662249814
+baseline,pfas_ind_baseline,household_size_dechild,Age,0.0,<30,1112,2651.4480714653923,1363.2979011733514
+baseline,pfas_ind_baseline,household_size_dechild,Age,1.0,30-34,3096,2887.3356186700953,1740.2769545582748
+baseline,pfas_ind_baseline,household_size_dechild,Age,2.0,35-39,6526,2738.365890092953,1716.91551158283
+baseline,pfas_ind_baseline,household_size_dechild,Age,3.0,40-44,9587,2774.8239396393233,1713.685605052854
+baseline,pfas_ind_baseline,household_size_dechild,Age,4.0,45-49,10855,2618.4000434022996,1602.6550755926662
+baseline,pfas_ind_baseline,household_size_dechild,Age,5.0,50-54,14215,2706.402060048961,1695.2125959480175
+baseline,pfas_ind_baseline,household_size_dechild,Age,6.0,55-64,37829,3523.7143581008563,2240.2982921594976
+baseline,pfas_ind_baseline,household_size_dechild,Age,7.0,>65,54855,4139.15625361536,2773.250153428749
+baseline,pfas_ind_baseline,household_size_dechild,Race_ethnicity,1.0,Asian,5930,2693.8050943244575,1585.0850641250377
+baseline,pfas_ind_baseline,household_size_dechild,Race_ethnicity,2.0,Black/African American,16254,3700.8449374771662,2298.801678479355
+baseline,pfas_ind_baseline,household_size_dechild,Race_ethnicity,3.0,Hispanic White,5870,2668.391360752284,1607.8532170318829
+baseline,pfas_ind_baseline,household_size_dechild,Race_ethnicity,4.0,Non-Hispanic White,103249,3419.1116042081276,2173.77457793394
+baseline,pfas_ind_baseline,household_size_dechild,Race_ethnicity,5.0,Other,6772,2885.988007167088,1718.002140926557
+baseline,pfas_ind_baseline,household_size_dechild,Children_0_12,0.0,No,121907,3435.4236382583986,2128.2276352987387
+baseline,pfas_ind_baseline,household_size_dechild,Children_0_12,1.0,Yes,16168,2866.670214923629,1852.7742672188467
+national_only,pfas_ind_national_only,household_size_dechild,Region,0.0,Mid Atlantic,24613,3480.2159948985245,2177.2389156768654
+national_only,pfas_ind_national_only,household_size_dechild,Region,1.0,North Central,28587,3219.3667291080933,2064.5592397850514
+national_only,pfas_ind_national_only,household_size_dechild,Region,2.0,Northeast,24194,3614.087790929867,2149.467762932335
+national_only,pfas_ind_national_only,household_size_dechild,Region,3.0,Southeast,23283,3420.8905528380733,2202.3192036736505
+national_only,pfas_ind_national_only,household_size_dechild,Region,4.0,Southwest,20560,3078.085381307036,1952.8650825923673
+national_only,pfas_ind_national_only,household_size_dechild,Region,5.0,West,16838,2848.293781379048,1699.2298828043972
+national_only,pfas_ind_national_only,household_size_dechild,Age,0.0,<30,1112,2605.7389798622457,1336.0013466504279
+national_only,pfas_ind_national_only,household_size_dechild,Age,1.0,30-34,3096,2850.91154091446,1709.3874638616257
+national_only,pfas_ind_national_only,household_size_dechild,Age,2.0,35-39,6526,2703.6555281471765,1689.6517979381354
+national_only,pfas_ind_national_only,household_size_dechild,Age,3.0,40-44,9587,2741.443100544514,1686.8945918899783
+national_only,pfas_ind_national_only,household_size_dechild,Age,4.0,45-49,10855,2586.3038759248448,1573.900405299869
+national_only,pfas_ind_national_only,household_size_dechild,Age,5.0,50-54,14215,2674.8117997366367,1671.4983125801034
+national_only,pfas_ind_national_only,household_size_dechild,Age,6.0,55-64,37829,3482.969002360497,2207.3961015389295
+national_only,pfas_ind_national_only,household_size_dechild,Age,7.0,>65,54855,4100.502004160862,2739.3815886630337
+national_only,pfas_ind_national_only,household_size_dechild,Race_ethnicity,1.0,Asian,5930,2680.9126768114106,1574.5684585835952
+national_only,pfas_ind_national_only,household_size_dechild,Race_ethnicity,2.0,Black/African American,16254,3660.9246746246345,2267.4781928439147
+national_only,pfas_ind_national_only,household_size_dechild,Race_ethnicity,3.0,Hispanic White,5870,2656.0821887323714,1598.8841331581045
+national_only,pfas_ind_national_only,household_size_dechild,Race_ethnicity,4.0,Non-Hispanic White,103249,3377.1135213550047,2136.812700822202
+national_only,pfas_ind_national_only,household_size_dechild,Race_ethnicity,5.0,Other,6772,2859.4481108730997,1700.1336277031987
+national_only,pfas_ind_national_only,household_size_dechild,Children_0_12,0.0,No,121907,3398.274877408596,2097.015930817675
+national_only,pfas_ind_national_only,household_size_dechild,Children_0_12,1.0,Yes,16168,2830.5793744960183,1824.875880135752
+exclude_butter_potatoes_olive_oil,pfas_ind_exclude_bpo,household_size_dechild,Region,0.0,Mid Atlantic,24613,1926.8442463395882,1046.7082472437473
+exclude_butter_potatoes_olive_oil,pfas_ind_exclude_bpo,household_size_dechild,Region,1.0,North Central,28587,1709.3895540046067,1002.8185843476406
+exclude_butter_potatoes_olive_oil,pfas_ind_exclude_bpo,household_size_dechild,Region,2.0,Northeast,24194,1771.7140994607187,895.2494888868958
+exclude_butter_potatoes_olive_oil,pfas_ind_exclude_bpo,household_size_dechild,Region,3.0,Southeast,23283,1905.807956893316,1072.064344054296
+exclude_butter_potatoes_olive_oil,pfas_ind_exclude_bpo,household_size_dechild,Region,4.0,Southwest,20560,1607.5360522629887,900.5603599407602
+exclude_butter_potatoes_olive_oil,pfas_ind_exclude_bpo,household_size_dechild,Region,5.0,West,16838,1528.3079416668168,777.1626096735887
+exclude_butter_potatoes_olive_oil,pfas_ind_exclude_bpo,household_size_dechild,Age,0.0,<30,1112,1466.0142716123412,648.5368954364279
+exclude_butter_potatoes_olive_oil,pfas_ind_exclude_bpo,household_size_dechild,Age,1.0,30-34,3096,1481.5749678537009,792.4018830093827
+exclude_butter_potatoes_olive_oil,pfas_ind_exclude_bpo,household_size_dechild,Age,2.0,35-39,6526,1413.0986802667087,791.2955989786462
+exclude_butter_potatoes_olive_oil,pfas_ind_exclude_bpo,household_size_dechild,Age,3.0,40-44,9587,1452.3959791252346,799.2158805754024
+exclude_butter_potatoes_olive_oil,pfas_ind_exclude_bpo,household_size_dechild,Age,4.0,45-49,10855,1386.2111576137033,754.1606640256426
+exclude_butter_potatoes_olive_oil,pfas_ind_exclude_bpo,household_size_dechild,Age,5.0,50-54,14215,1434.6834314914113,788.7683486291965
+exclude_butter_potatoes_olive_oil,pfas_ind_exclude_bpo,household_size_dechild,Age,6.0,55-64,37829,1850.83764491056,1021.7759932831365
+exclude_butter_potatoes_olive_oil,pfas_ind_exclude_bpo,household_size_dechild,Age,7.0,>65,54855,2172.763197058853,1235.5182854121158
+exclude_butter_potatoes_olive_oil,pfas_ind_exclude_bpo,household_size_dechild,Race_ethnicity,1.0,Asian,5930,1666.3432153949195,814.8673746865727
+exclude_butter_potatoes_olive_oil,pfas_ind_exclude_bpo,household_size_dechild,Race_ethnicity,2.0,Black/African American,16254,2359.654343116123,1313.6633592109476
+exclude_butter_potatoes_olive_oil,pfas_ind_exclude_bpo,household_size_dechild,Race_ethnicity,3.0,Hispanic White,5870,1373.953886112368,759.8192470607598
+exclude_butter_potatoes_olive_oil,pfas_ind_exclude_bpo,household_size_dechild,Race_ethnicity,4.0,Non-Hispanic White,103249,1698.0129806162156,935.9182508415776
+exclude_butter_potatoes_olive_oil,pfas_ind_exclude_bpo,household_size_dechild,Race_ethnicity,5.0,Other,6772,1558.073012782205,835.2927284173182
+exclude_butter_potatoes_olive_oil,pfas_ind_exclude_bpo,household_size_dechild,Children_0_12,0.0,No,121907,1815.7951093204572,970.1862231823347
+exclude_butter_potatoes_olive_oil,pfas_ind_exclude_bpo,household_size_dechild,Children_0_12,1.0,Yes,16168,1455.467004593121,856.4294989266466
+total_household_size,pfas_ind_total_household,household_size,Region,0.0,Mid Atlantic,24613,3294.911929170749,2009.4619315897983
+total_household_size,pfas_ind_total_household,household_size,Region,1.0,North Central,28587,3135.004306858924,1990.6347778397417
+total_household_size,pfas_ind_total_household,household_size,Region,2.0,Northeast,24194,3400.3846100894452,1963.6691702559363
+total_household_size,pfas_ind_total_household,household_size,Region,3.0,Southeast,23283,3197.3371080625034,2007.107345760703
+total_household_size,pfas_ind_total_household,household_size,Region,4.0,Southwest,20560,2798.2153244202214,1727.163765497031
+total_household_size,pfas_ind_total_household,household_size,Region,5.0,West,16838,2627.405631723998,1528.8666525862957
+total_household_size,pfas_ind_total_household,household_size,Age,0.0,<30,1112,2360.332271791458,1177.5165169047807
+total_household_size,pfas_ind_total_household,household_size,Age,1.0,30-34,3096,2267.1929915857763,1344.877822050862
+total_household_size,pfas_ind_total_household,household_size,Age,2.0,35-39,6526,1972.1425482816608,1231.5225571083047
+total_household_size,pfas_ind_total_household,household_size,Age,3.0,40-44,9587,2206.930876005067,1338.6479168247972
+total_household_size,pfas_ind_total_household,household_size,Age,4.0,45-49,10855,2296.0725827316237,1391.335532181646
+total_household_size,pfas_ind_total_household,household_size,Age,5.0,50-54,14215,2569.3270885772085,1593.7753296577166
+total_household_size,pfas_ind_total_household,household_size,Age,6.0,55-64,37829,3456.675279133819,2178.6219204980466
+total_household_size,pfas_ind_total_household,household_size,Age,7.0,>65,54855,4105.11692115974,2736.6225392928427
+total_household_size,pfas_ind_total_household,household_size,Race_ethnicity,1.0,Asian,5930,2406.601161591302,1377.3029243601036
+total_household_size,pfas_ind_total_household,household_size,Race_ethnicity,2.0,Black/African American,16254,3414.735968465144,2059.3670971778433
+total_household_size,pfas_ind_total_household,household_size,Race_ethnicity,3.0,Hispanic White,5870,2392.701217420965,1403.0316365796907
+total_household_size,pfas_ind_total_household,household_size,Race_ethnicity,4.0,Non-Hispanic White,103249,3205.7273458310087,1986.8756400229531
+total_household_size,pfas_ind_total_household,household_size,Race_ethnicity,5.0,Other,6772,2605.6312954029004,1502.6487520288747
+total_household_size,pfas_ind_total_household,household_size,Children_0_12,0.0,No,121907,3435.4236382583986,2128.2276352987387
+total_household_size,pfas_ind_total_household,household_size,Children_0_12,1.0,Yes,16168,1681.4975725526276,1111.9872385685744
+adult_equivalence,pfas_ind_adult_equiv,adult_equiv_scale,Region,0.0,Mid Atlantic,24613,4206.039314457506,2698.519970424438
+adult_equivalence,pfas_ind_adult_equiv,adult_equiv_scale,Region,1.0,North Central,28587,4018.2512603508108,2670.4592089162325
+adult_equivalence,pfas_ind_adult_equiv,adult_equiv_scale,Region,2.0,Northeast,24194,4354.876434267329,2640.9106526227447
+adult_equivalence,pfas_ind_adult_equiv,adult_equiv_scale,Region,3.0,Southeast,23283,4109.349045333816,2701.5383521281824
+adult_equivalence,pfas_ind_adult_equiv,adult_equiv_scale,Region,4.0,Southwest,20560,3661.005891620589,2377.65636326994
+adult_equivalence,pfas_ind_adult_equiv,adult_equiv_scale,Region,5.0,West,16838,3429.120725726096,2104.6414512030206
+adult_equivalence,pfas_ind_adult_equiv,adult_equiv_scale,Age,0.0,<30,1112,2931.533031021365,1545.761383830306
+adult_equivalence,pfas_ind_adult_equiv,adult_equiv_scale,Age,1.0,30-34,3096,3118.0683821609714,1918.5018654003459
+adult_equivalence,pfas_ind_adult_equiv,adult_equiv_scale,Age,2.0,35-39,6526,3016.82624778579,1947.2955060036982
+adult_equivalence,pfas_ind_adult_equiv,adult_equiv_scale,Age,3.0,40-44,9587,3219.4936507384746,2044.2665716554698
+adult_equivalence,pfas_ind_adult_equiv,adult_equiv_scale,Age,4.0,45-49,10855,3233.966006448513,2049.1253389173844
+adult_equivalence,pfas_ind_adult_equiv,adult_equiv_scale,Age,5.0,50-54,14215,3444.3460214501856,2226.3654362341085
+adult_equivalence,pfas_ind_adult_equiv,adult_equiv_scale,Age,6.0,55-64,37829,4346.02211291725,2837.449690935108
+adult_equivalence,pfas_ind_adult_equiv,adult_equiv_scale,Age,7.0,>65,54855,4944.81653775418,3359.8983864931006
+adult_equivalence,pfas_ind_adult_equiv,adult_equiv_scale,Race_ethnicity,1.0,Asian,5930,3280.446886633441,1977.9456080336222
+adult_equivalence,pfas_ind_adult_equiv,adult_equiv_scale,Race_ethnicity,2.0,Black/African American,16254,4352.996997701029,2796.0333202933734
+adult_equivalence,pfas_ind_adult_equiv,adult_equiv_scale,Race_ethnicity,3.0,Hispanic White,5870,3308.7501492397396,2041.3550838122196
+adult_equivalence,pfas_ind_adult_equiv,adult_equiv_scale,Race_ethnicity,4.0,Non-Hispanic White,103249,4085.3502543730833,2640.9106197073033
+adult_equivalence,pfas_ind_adult_equiv,adult_equiv_scale,Race_ethnicity,5.0,Other,6772,3487.8807184317648,2144.8793949209066
+adult_equivalence,pfas_ind_adult_equiv,adult_equiv_scale,Children_0_12,0.0,No,121907,4213.042526097032,2680.2734839483205
+adult_equivalence,pfas_ind_adult_equiv,adult_equiv_scale,Children_0_12,1.0,Yes,16168,3021.2163386518837,2014.796030036033

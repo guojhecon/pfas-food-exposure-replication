@@ -1,0 +1,4 @@
+analysis,n_household_years,weighted_household_year_mean,weighted_person_ratio,zero_exposure_household_years
+baseline,138075,3167.360143587445,2773.540191589801,352
+ct_low,138075,2960.8964410488243,2601.1337648381523,352
+ct_high,138075,3878.7434145722436,3367.6822651425996,352

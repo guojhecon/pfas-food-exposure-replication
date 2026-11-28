@@ -1,0 +1,93 @@
+\begingroup
+\scriptsize
+\setstretch{1}
+\renewcommand{\arraystretch}{1.2}
+\setlength{\tabcolsep}{6pt}
+\begin{longtable}{@{}lrrrr@{}}
+\caption{State-level wild-cluster-bootstrap robustness of regression estimates}
+\label{tab:reg_state_robustness}\\
+\toprule
+& \multicolumn{2}{c}{Model 1: without spending} & \multicolumn{2}{c}{Model 2: with spending} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Variable & Estimate & WCB $p$ & Estimate & WCB $p$ \\
+\midrule
+\endfirsthead
+\multicolumn{5}{l}{\textit{Table \thetable\ continued}}\\
+\toprule
+& \multicolumn{2}{c}{Model 1: without spending} & \multicolumn{2}{c}{Model 2: with spending} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Variable & Estimate & WCB $p$ & Estimate & WCB $p$ \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{\textit{Continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+
+\multicolumn{5}{l}{\textbf{Region} (reference: Mid Atlantic)}\\
+North Central & $-62.54$ & 0.412 & 2.21 & 0.968\\
+Northeast & 135.18 & 0.364 & 168.99 & 0.104\\
+Southeast & $-144.60$ & 0.076 & $-147.77$ & 0.050\\
+Southwest & $-270.96$ & 0.064 & $-240.03$ & 0.014\\
+West & $-478.37$ & 0.204 & $-446.95$ & 0.104\\
+
+\addlinespace
+\multicolumn{5}{l}{\textbf{Age} (reference: $<30$)}\\
+30--34 & 377.21 & 0.016 & 248.36 & 0.072\\
+35--39 & 389.03 & 0.030 & 179.51 & 0.244\\
+40--44 & 389.23 & 0.026 & 214.99 & 0.112\\
+45--49 & 181.86 & 0.214 & 125.83 & 0.352\\
+50--54 & 148.38 & 0.372 & 102.16 & 0.476\\
+55--64 & 754.12 & $<0.001$ & 587.29 & $<0.001$\\
+$65+$ & 1165.53 & $<0.001$ & 952.55 & $<0.001$\\
+
+\addlinespace
+\multicolumn{5}{l}{\textbf{Household income} (reference: $<\$30{,}000$)}\\
+\$30,000--49,999 & $-97.05$ & 0.092 & $-69.69$ & 0.110\\
+\$50,000--69,999 & 24.26 & 0.732 & 17.66 & 0.730\\
+\$70,000--99,999 & $-19.84$ & 0.716 & 2.07 & 0.948\\
+$\$100,000+$ & $-76.43$ & 0.186 & $-86.77$ & 0.096\\
+
+\addlinespace
+\multicolumn{5}{l}{\textbf{Race and ethnicity} (reference: Asian)}\\
+Black/African American & 546.34 & $<0.001$ & 465.70 & $<0.001$\\
+Hispanic White & $-58.72$ & 0.578 & $-124.35$ & 0.222\\
+Non-Hispanic White & 316.41 & 0.008 & 78.52 & 0.376\\
+Other & 131.65 & 0.270 & 27.75 & 0.758\\
+
+\addlinespace
+\multicolumn{5}{l}{\textbf{Married} (reference: No)}\\
+Yes & $-82.58$ & 0.050 & 427.58 & $<0.001$\\
+
+\addlinespace
+\multicolumn{5}{l}{\textbf{Employment} (reference: Full-time)}\\
+Part-time & 117.71 & 0.014 & $-16.19$ & 0.706\\
+Unemployment & 329.99 & $<0.001$ & 122.97 & $<0.001$\\
+
+\addlinespace
+\multicolumn{5}{l}{\textbf{Education} (reference: high school or less)}\\
+Some college / college graduate & 49.71 & 0.176 & 22.13 & 0.532\\
+Postgraduate & $-77.50$ & 0.124 & $-134.57$ & 0.002\\
+
+\addlinespace
+\multicolumn{5}{l}{\textbf{Children under 18} (reference: No)}\\
+Yes & $-476.61$ & $<0.001$ & $-79.62$ & 0.042\\
+
+\addlinespace
+\multicolumn{5}{l}{\textbf{WIC} (reference: No)}\\
+Yes & $-41.10$ & 0.430 & $-113.51$ & 0.042\\
+
+\addlinespace
+Annual per-capita grocery spending (USD) & --- & --- & 0.89 & $<0.001$\\
+
+\addlinespace
+Observations & 138,075 & & 138,075 & \\
+State clusters & 49 & & 49 & \\
+\end{longtable}
+
+\begin{minipage}{0.95\linewidth}
+\footnotesize
+\textit{Notes:} The dependent variable and specifications are identical to those in main-text Table 3. WCB reports wild-cluster-bootstrap $p$-values based on 1,000 replications, Rademacher weights, and 49 state-level clusters (48 states plus Washington, DC). Both models absorb year fixed effects and include all household controls reported in main-text Table 3; Model 2 additionally controls for annual per-capita grocery spending, calculated as annual household grocery spending divided by household size excluding children aged 12 or younger and reported in U.S. dollars.
+\end{minipage}
+\endgroup
