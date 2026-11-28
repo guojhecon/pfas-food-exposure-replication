@@ -1,0 +1,121 @@
+% Literature-search flow chart for inclusion in Supplementary.tex.
+% Use with: \input{figure/literature_search_flowchart}
+\begin{figure}[p]
+\centering
+\begin{singlespace}
+\begin{adjustbox}{max width=\textwidth,max totalheight=0.82\textheight,center}
+\begin{tikzpicture}[
+  x=1mm,
+  y=1mm,
+  mainbox/.style={
+    draw,
+    rounded corners=1.5pt,
+    align=center,
+    text width=67mm,
+    minimum height=13mm,
+    inner sep=2.5mm,
+    font=\sffamily\small,
+    fill=white
+  },
+  sidebox/.style={
+    draw,
+    rounded corners=1.5pt,
+    align=left,
+    text width=64mm,
+    minimum height=13mm,
+    inner sep=2mm,
+    font=\sffamily\footnotesize,
+    fill=gray!8
+  },
+  stagelabel/.style={
+    font=\sffamily\footnotesize\bfseries,
+    rotate=90,
+    anchor=center
+  },
+  flowarrow/.style={-{Stealth[length=2.2mm]},thick}
+]
+
+% Fixed positions reproduce the intended flow-chart layout and prevent
+% interference from node names or spacing settings elsewhere in the document.
+\node[mainbox,minimum height=20mm] (lit-search) at (0,0) {
+Database search (Scopus, Web of Science)\\
+``PFAS'' + ``U.S.''/``United States''\\
++ 260 product names from\\
+two FDA TDS collections\\
+Published 2010--2023 (criterion 1)
+};
+
+\node[mainbox] (lit-records) at (0,-27) {
+Records identified\\
+$n=495$ (Scopus: 269; Web of Science: 226)
+};
+
+\node[mainbox] (lit-dedup) at (0,-52) {
+Duplicates removed
+};
+
+\node[mainbox] (lit-abstract) at (0,-77) {
+Abstract screening\\
+against criteria (2) and (3)
+};
+
+\node[mainbox] (lit-fulltext) at (0,-102) {
+Full-text assessment\\
+$n=92$ (Scopus: 45; Web of Science: 47)
+};
+
+\node[mainbox] (lit-included) at (0,-127) {
+Sources with usable concentration data\\
+8 peer-reviewed studies + 7 FDA TDS datasets
+};
+
+\node[mainbox,minimum height=18mm] (lit-final) at (0,-154) {
+Harmonized PFOA+PFOS\\
+concentration database\\
+45 national or region-specific\\
+entries; 41 distinct products
+};
+
+\node[sidebox,minimum height=19mm] (lit-excl-abstract) at (75,-77) {
+\textbf{Excluded at abstract stage}\\
+e.g., environmental media only, occupational exposure, packaging without
+food-contact testing, and non-food products
+};
+
+\node[sidebox,minimum height=15mm] (lit-excl-fulltext) at (75,-102) {
+\textbf{Excluded at full-text stage}\\
+No usable quantitative measurements of U.S. retail food or beverage samples
+};
+
+\node[sidebox,minimum height=25mm] (lit-harmonization) at (75,-154) {
+\textbf{Harmonization rules}\\
+$\cdot$ below detection limit set to 0 (lower bound)\\
+$\cdot$ average within study, then equal weight across studies\\
+$\cdot$ national vs. regional products\\
+\phantom{$\cdot$ }(six TDS market regions)
+};
+
+% Main flow
+\draw[flowarrow] (lit-search.south) -- (lit-records.north);
+\draw[flowarrow] (lit-records.south) -- (lit-dedup.north);
+\draw[flowarrow] (lit-dedup.south) -- (lit-abstract.north);
+\draw[flowarrow] (lit-abstract.south) -- (lit-fulltext.north);
+\draw[flowarrow] (lit-fulltext.south) -- (lit-included.north);
+\draw[flowarrow] (lit-included.south) -- (lit-final.north);
+
+% Exclusions and harmonization
+\draw[flowarrow] (lit-abstract.east) -- (lit-excl-abstract.west);
+\draw[flowarrow] (lit-fulltext.east) -- (lit-excl-fulltext.west);
+\draw[flowarrow,dashed] (lit-harmonization.west) -- (lit-final.east);
+
+% Stage labels at fixed positions on the left margin
+\node[stagelabel] at (-43,-27) {Identification};
+\node[stagelabel] at (-43,-89.5) {Screening};
+\node[stagelabel] at (-43,-140.5) {Included};
+
+\end{tikzpicture}
+\end{adjustbox}
+\end{singlespace}
+\caption{Literature-search screening and concentration-data harmonization workflow.}
+\label{fig:literature_search_flow}
+\end{figure}

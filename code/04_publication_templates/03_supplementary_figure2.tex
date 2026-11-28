@@ -1,0 +1,27 @@
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[
+    node distance=1.5cm,
+    every node/.style={draw, rectangle, rounded corners, align=center, minimum width=3.5cm, minimum height=0.9cm},
+    arrow/.style={->, thick}
+]
+
+\node (dep) {Department (19):eg.
+ DAIRY \& FROZEN};
+\node (sc) [below of=dep] {Super Category  (154): eg. MILK PRODUCTS \& PREPARED FOODS};
+\node (cat) [below of=sc] {Category (1,399): eg. BEEF \& TUNA};
+\node (seg) [below of=cat, , xshift=-4.5cm] {Segment (3,385): eg. MEATBALL \& THIGHS}; \node (sub) [below of=cat, , xshift=4.5cm] {Subcategory (3,562): eg. GROUND \& FRIED};
+
+\draw[arrow] (dep) -- (sc);
+\draw[arrow] (sc) -- (cat);
+\draw[arrow] (cat) -- (seg);
+\draw[arrow] (cat) -- (sub);
+
+\end{tikzpicture}
+\caption{Hierarchical Product Classification Structure}
+\label{product_hierarchy}
+\par\vspace{0.5em}
+\begin{minipage}{\textwidth}
+\footnotesize
+\textit{Notes:} The figure illustrates the hierarchical product classification system used in the NielsenIQ data. Numbers in parentheses indicate the total number of product groups within each classification level.\end{minipage}
+\end{figure}
